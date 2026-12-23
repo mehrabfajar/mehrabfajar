@@ -1,4 +1,4 @@
-uate ## Hi there 👋 
+## Hi there 👋 
 
 
 I’m a double-degree master's graduate with a background that blends industrial systems and technology. I’m passionate about solving real-world problems through smart, efficient, and sustainable solutions that make a real difference. I enjoy working on impactful AI solutions, industrial automation, and scalable software projects. 
