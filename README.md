@@ -1,7 +1,10 @@
-## Hi there 👋 
+## Hi, I’m Mehrab! 👋 
 
+I connect industrial engineering, data, and digital technology to improve how systems and teams work.
 
-I’m a double-degree master's graduate with a background that blends industrial systems and technology. I’m passionate about solving real-world problems through smart, efficient, and sustainable solutions that make a real difference. I enjoy working on impactful AI solutions, industrial automation, and scalable software projects. 
+My experience spans industrial AI, process improvement, and technical project delivery—from developing an AI monitoring application across three laser cutting machines to support operational visibility, achieving a 97.04% frame-level F1-score, to leading a team of seven across 90+ client projects and improving workflows to reduce completion time by 20%.
+
+I enjoy connecting people, processes, and data—understanding operational needs and turning them into practical solutions with measurable results. Always curious, I’m drawn to opportunities where innovation, operations, and technology come together to build smarter, more efficient, and sustainable ways of working. 
 <br><br>
 ✨ Always curious and open to new opportunities where innovation, operations, and technology intersect.
 <br><br><br>
@@ -9,12 +12,6 @@ I’m a double-degree master's graduate with a background that blends industrial
 
 - Master of Computer Science | University of Trento, Italy <br>
 - Master of Industrial Engineering | Centrale Nantes, France
-<br>
-
-⚡ Fun Facts
-
-- I care about README formatting more than necessary.
-- My code works perfectly until I screen share.
 <br>
 
 
